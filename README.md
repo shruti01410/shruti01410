@@ -1,55 +1,40 @@
-<div align="center">
+Hi, I'm **Shruti Rudrawar**
 
-  <img src="https://avatars.githubusercontent.com/u/197483476?v=4?s=120" width="120" alt="Shruti Rudrawar" />
+**Data Analyst | Full-Stack Developer | Applied AI (LLMs, RAG) | Building data-driven intelligent apps**
 
-  # Shruti Rudrawar
+I build practical data products and web applications, with a focus on data analysis, backend engineering, full-stack development, and real-world problems. My experience includes writing SQL for trend analysis, cleaning and visualizing data with Python and Power BI, developing REST APIs, implementing JWT authentication, designing database-backed workflows, and building AI-powered features such as retrieval-augmented document assistants and tool-calling LLM agents. I'm particularly interested in analytics engineering, data quality, scalable application architecture, and practical applications of AI and LLMs.
 
-  **Data Analyst · Full-Stack Developer · Applied AI Builder**
+[GitHub](https://github.com/shruti01410) · [RAG Assistant (Live)](https://rag-assistant-q2uex34qv7paevxtzora8n.streamlit.app/) · [AI Agent (Live)](https://ai-agent-tool-calling-xax9pz9munbfvslqcqrzay.streamlit.app/) · [Repo Analyzer (Live)](https://app-repo-analyzer-it396haccgjo8ijzcvafpe.streamlit.app/)
 
-  _Turning raw data into decisions, and ideas into working software._
+## Technical Skills
 
-</div>
+- **Languages:** SQL, Python, JavaScript, TypeScript
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, Ant Design, React Router
+- **Backend & APIs:** Node.js, Express.js, REST APIs, JWT, SQLite, MongoDB
+- **Data & Visualization:** Power BI, Pandas, NumPy, Matplotlib, Seaborn, Excel, Tableau *(coursework)*
+- **AI & Integrations:** RAG pipelines, Groq API, LangChain text splitters, sentence-transformers, NumPy vector search, tool/function calling, prompt engineering
+- **Tools & Infrastructure:** Git, GitHub, npm, Streamlit, pytest, Vercel, Railway
 
----
+## Experience
 
-## 👋 About me
+- **Data Analytics Intern — OrbitAvanya Tech LLP** _(Remote, Jul–Oct 2025)_: Analyzed 10,000+ records with SQL for business insights, built 5+ Power BI dashboards for faster reporting, cleaned and transformed data with Python and Excel, and communicated findings to identify performance gaps.
 
-I'm **Shruti Rudrawar** — a data analyst and developer with a Computer Science foundation (B.Tech, expected 2026) and hands-on experience across the full loop: understanding requirements, cleaning and querying data, building interactive dashboards, and shipping real web and AI applications.
-
-My Data Analytics internship at **OrbitAvanya Tech LLP** turned 10,000+ records into SQL-driven insights and 5+ Power BI dashboards for faster decision-making. Since then I've built production-style applications that bring analytics and modern web engineering together — from retrieval-augmented document assistants to LLM agents that call tools on their own.
-
-## 🧠 Technical expertise
-
-- **Data & analytics:** SQL (joins, aggregation, trend analysis) · Python (Pandas, NumPy) · Exploratory Data Analysis (EDA) · Statistics · Excel · Power BI · Tableau
-- **Software engineering:** JavaScript / TypeScript · React · Next.js · Node.js · Express · REST APIs · MongoDB · SQLite · JWT authentication · Tailwind CSS
-- **Applied AI:** RAG pipelines · embeddings & vector search (sentence-transformers, NumPy) · Groq LLM API · LangChain text splitters · Streamlit · tool / function calling
-- **Delivery & quality:** pytest unit tests · data cleaning & validation · dashboard design · Git & GitHub · open-source collaboration
-
-## 🚀 Selected work
-
-- **[RAG Document Assistant](https://github.com/shruti01410/rag-assistant)** — Ask questions about your PDFs and get answers grounded in the document, with page-level citations. [Live app](https://rag-assistant-q2uex34qv7paevxtzora8n.streamlit.app/) · `Python` `Streamlit` `pypdf` `sentence-transformers` `Groq` `NumPy`
-- **[AI Agent with Tool Calling](https://github.com/shruti01410/ai-agent-tool-calling)** — An LLM agent that decides when to use math, live weather or Wikipedia tools, with a tool-inspector trail. [Live app](https://ai-agent-tool-calling-xax9pz9munbfvslqcqrzay.streamlit.app/) · `Python` `Groq` `Streamlit`
-- **[GitHub Repository AI Analyzer](https://github.com/shruti01410/github-repo-analyzer)** — AI reports for any GitHub repo: stats, architecture, recommendations and good-first-issues. Includes a merged upstream fix in [databrickslabs/dqx#1766](https://github.com/databrickslabs/dqx/pull/1766). [Live app](https://app-repo-analyzer-it396haccgjo8ijzcvafpe.streamlit.app/) · `GitHub REST API` `Groq` `Plotly` `pytest`
-- **[HUMSEE SCORE](https://github.com/shruti01410/applicant-scorecard)** — Recruiting scorecard with a 16-parameter scoring model, role-based access, approval workflows and analytics. `React` `Node.js` `SQLite` `JWT`
-- **[Sales Performance Analysis](https://github.com/shruti01410/Sales-Performance-Analysis)** — Revenue trends, regional performance and product insights in an interactive Power BI dashboard. `SQL` `Power BI`
-- **[Customer Behavior Analysis](https://github.com/shruti01410/Customer-Behavior-Analysis)** — EDA of purchasing patterns and churn indicators for data-driven decisions. `Python` `Pandas` `NumPy` `Seaborn`
-- **[Luxe Dine — Restaurant Management System](https://github.com/shruti01410/restaurant-management-system)** — Menu, cart, reservations, Stripe payments and an admin dashboard. `React` `Node.js` `MongoDB` `Stripe`
-
-## 🎓 Education & credentials
+## Education & Certifications
 
 - **B.Tech, Computer Science** — Pimpri Chinchwad University, Pune _(Expected 2026)_
 - **Diploma, Information Technology** — Govt. Polytechnic, Nanded _(75%)_
 - **Data Analytics Job Simulation** — Deloitte Australia
 - **Data Visualization & R** — Coursera · **Data Visualization with Tableau** — Coursera
 
-## 📈 Currently exploring
+## Selected Work
 
-Analytics engineering, data-quality frameworks, and production-grade AI agents.
+- **[RAG Document Assistant](https://github.com/shruti01410/rag-assistant)** — PDF Q&A grounded in your documents with page-level citations. `Python` `Streamlit` `sentence-transformers` `Groq`
+- **[AI Agent with Tool Calling](https://github.com/shruti01410/ai-agent-tool-calling)** — LLM agent that chooses between math, live weather and Wikipedia tools. `Python` `Groq` `Streamlit`
+- **[GitHub Repository AI Analyzer](https://github.com/shruti01410/github-repo-analyzer)** — AI reports for any GitHub repo. Includes a merged upstream fix in [databrickslabs/dqx#1766](https://github.com/databrickslabs/dqx/pull/1766). `GitHub REST API` `Groq` `Plotly` `pytest`
+- **[HUMSEE SCORE](https://github.com/shruti01410/applicant-scorecard)** — Recruiting scorecard with 16-parameter scoring, role-based access and approval workflows. `React` `Node.js` `SQLite` `JWT`
+- **[Sales Performance Analysis](https://github.com/shruti01410/Sales-Performance-Analysis)** — Revenue trends and regional performance in a Power BI dashboard. `SQL` `Power BI`
+- **[Customer Behavior Analysis](https://github.com/shruti01410/Customer-Behavior-Analysis)** — EDA of purchasing patterns and churn indicators. `Python` `Pandas` `NumPy` `Seaborn`
 
 ---
 
-<div align="center">
-
 ⭐ If any of this helps you, consider starring the repositories.
-
-</div>
