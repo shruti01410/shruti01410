@@ -2,11 +2,13 @@ Hi, I'm **Shruti Rudrawar**
 
 **Data Analyst | Full-Stack Developer | Applied AI (LLMs, RAG) | Building data-driven intelligent apps**
 
-I build practical data products and web applications, with a focus on data analysis, backend engineering, full-stack development, and real-world problems. My experience includes writing SQL for trend analysis, cleaning and visualizing data with Python and Power BI, developing REST APIs, implementing JWT authentication, designing database-backed workflows, and building AI-powered features such as retrieval-augmented document assistants and tool-calling LLM agents. I'm particularly interested in analytics engineering, data quality, scalable application architecture, and practical applications of AI and LLMs.
+## Bio
+
+I build practical data products and web applications, with a focus on data analysis, backend engineering, full-stack development, and real-world problems. My experience includes writing SQL for trend analysis, cleaning and visualizing data with Python and Power BI, developing REST APIs, implementing JWT authentication, designing database-backed workflows, and building AI-powered features such as retrieval-augmented document assistants and tool-calling LLM agents. I'm particularly interested in analytics engineering, data quality, scalable application architecture, and practical applications of AI and LLMs. Based in Nanded, India, with a B.Tech in Computer Science (expected 2026).
 
 [GitHub](https://github.com/shruti01410) · [AstrologyAI (Live)](https://astro-gilt-ten.vercel.app) · [Smruti — Daily Wisdom (Live)](https://frontend-pi-ten-k8iyicf9ez.vercel.app) · [RAG Assistant (Live)](https://rag-assistant-q2uex34qv7paevxtzora8n.streamlit.app/)
 
-## Technical Skills
+## Skills & Expertise
 
 - **Languages:** SQL, Python, JavaScript, TypeScript
 - **Frontend:** React, Next.js, Vite, Tailwind CSS, Ant Design, React Router
