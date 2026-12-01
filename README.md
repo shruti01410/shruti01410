@@ -6,7 +6,7 @@ Hi, I'm **Shruti Rudrawar**
 
 I build practical data products and web applications, with a focus on data analysis, backend engineering, full-stack development, and real-world problems. My experience includes writing SQL for trend analysis, cleaning and visualizing data with Python and Power BI, developing REST APIs, implementing JWT authentication, designing database-backed workflows, and building AI-powered features such as retrieval-augmented document assistants and tool-calling LLM agents. I'm particularly interested in analytics engineering, data quality, scalable application architecture, and practical applications of AI and LLMs. Based in Nanded, India, with a B.Tech in Computer Science (expected 2026).
 
-[GitHub](https://github.com/shruti01410) · [AstrologyAI (Live)](https://astro-gilt-ten.vercel.app) · [Smruti — Daily Wisdom (Live)](https://frontend-pi-ten-k8iyicf9ez.vercel.app) · [RAG Assistant (Live)](https://rag-assistant-q2uex34qv7paevxtzora8n.streamlit.app/)
+[LinkedIn](https://www.linkedin.com/in/shrutii-rudrawar-901694245) · [GitHub](https://github.com/shruti01410) · [AstrologyAI (Live)](https://astro-gilt-ten.vercel.app) · [Smruti — Daily Wisdom (Live)](https://frontend-pi-ten-k8iyicf9ez.vercel.app) · [RAG Assistant (Live)](https://rag-assistant-q2uex34qv7paevxtzora8n.streamlit.app/)
 
 ## Skills & Expertise
 
@@ -19,6 +19,7 @@ I build practical data products and web applications, with a focus on data analy
 
 ## Experience
 
+- **Strategic & Interdisciplinary Transformation Analyst — ISHR (Global Recruitment & HR Solution Providers)** _(Pune, Sep 2026 – Present)_: Working at the intersection of recruitment operations and AI product building — understanding the problem before building the solution. Built **HUMSEE SCORE**, an internal 16-parameter candidate evaluation app with role-based access, approval workflows, analytics and deterministic scoring; also exploring AI tools that make hiring decisions more transparent.
 - **Data Analytics Intern — OrbitAvanya Tech LLP** _(Remote, Jul–Oct 2025)_: Analyzed 10,000+ records with SQL for business insights, built 5+ Power BI dashboards for faster reporting, cleaned and transformed data with Python and Excel, and communicated findings to identify performance gaps.
 
 ## Education & Certifications
